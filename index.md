@@ -1,9 +1,11 @@
 ## Dipesh Karki web exercise
-[Home](./) | [About Me](about.html)
+
 
 **Course:** IT00AS78-3008 Tools of Software Development
 
 **Student:** Dipesh Karki
+
+[Home](./) | [About Me](about.html)
 
 ---
 
